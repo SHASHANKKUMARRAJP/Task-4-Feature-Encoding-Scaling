@@ -1,0 +1,11 @@
+age,hours_per_week,income,workclass_Government,workclass_Private,workclass_Self-emp,education_Bachelors,education_HighSchool,education_Masters,education_PhD,marital_status_Married,marital_status_Single,occupation_Assistant,occupation_Clerk,occupation_Designer,occupation_Doctor,occupation_Engineer,occupation_Manager,occupation_Professor,occupation_Scientist,occupation_Student,sex_Female,sex_Male
+-0.8193447861518676,-0.051557352074145496,0,False,True,False,True,False,False,False,False,True,False,False,False,False,True,False,False,False,False,False,True
+0.47961646018645865,0.9795896894087645,1,False,False,True,False,False,True,False,True,False,False,False,False,True,False,False,False,False,False,True,False
+-0.5195844985353307,-0.5671308728156005,0,False,True,False,False,True,False,False,False,True,False,True,False,False,False,False,False,False,False,True,False
+1.0791370354195322,0.4640161686673095,1,True,False,False,True,False,False,False,True,False,False,False,False,False,False,True,False,False,False,False,True
+-1.5187854572571202,-2.1138514350399653,0,False,True,False,False,True,False,False,False,True,False,False,False,False,False,False,False,False,True,False,True
+0.07993607669774287,0.7733602811121825,1,False,True,False,False,False,True,False,True,False,False,False,False,False,False,False,False,True,False,True,False
+-0.41966440266315186,0.1546720562224365,0,False,False,True,True,False,False,False,False,True,False,False,True,False,False,False,False,False,False,False,True
+1.8784978023969638,1.4951632101502195,1,True,False,False,False,False,False,True,True,False,False,False,False,False,False,False,True,False,False,False,True
+0.7793767478029955,-0.051557352074145496,1,False,True,False,True,False,False,False,True,False,False,False,False,False,True,False,False,False,False,True,False
+-1.0191849778962254,-1.0827043935570555,0,False,True,False,False,True,False,False,False,True,True,False,False,False,False,False,False,False,False,True,False

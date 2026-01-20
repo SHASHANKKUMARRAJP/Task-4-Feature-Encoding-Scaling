@@ -1,0 +1,11 @@
+age,workclass,education,marital_status,occupation,sex,hours_per_week,income
+25,Private,Bachelors,Single,Engineer,Male,40,<=50K
+38,Self-emp,Masters,Married,Doctor,Female,50,>50K
+28,Private,HighSchool,Single,Clerk,Female,35,<=50K
+44,Government,Bachelors,Married,Manager,Male,45,>50K
+18,Private,HighSchool,Single,Student,Male,20,<=50K
+34,Private,Masters,Married,Scientist,Female,48,>50K
+29,Self-emp,Bachelors,Single,Designer,Male,42,<=50K
+52,Government,PhD,Married,Professor,Male,55,>50K
+41,Private,Bachelors,Married,Engineer,Female,40,>50K
+23,Private,HighSchool,Single,Assistant,Female,30,<=50K
